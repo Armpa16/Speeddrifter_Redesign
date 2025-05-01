@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- <link rel="stylesheet" href="css/font-awesome.min.css"> -->
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css' integrity='sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==' crossorigin='anonymous'/>
+    
+    <link rel="stylesheet" href="css/jquery.bxslider.css">
+    <!-- <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.17/jquery.bxslider.css' integrity='sha512-rV4fiystTwIvs71MLqeLbKbzosmgDS7VU5Xqk1IwFitAM+Aa9x/8Xil4CW+9DjOvVle2iqg4Ncagsbgu2MWxKQ==' crossorigin='anonymous'/> -->
+
+    <!-- <script src="js/jquery.min.js"></script> -->
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js' integrity='sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==' crossorigin='anonymous'></script>
+
+    <!-- <script src="js/jquery.bxslider.js"></script> -->
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.17/jquery.bxslider.min.js' integrity='sha512-LaBO0tZh1+6Ebk+EnHt/WsGM0UnmkCXfQ1rfhGmpa5MXUdslNuSSELBRcteHKz4k4ny+Op10Ax2fPoTNq+VcUg==' crossorigin='anonymous'></script>
+
+    <script src="js/menu_button.js"></script>
+    <script type="text/javascript">
+       $(document).ready(function(){
+            $('.bxslider').bxSlider({
+                mode: 'horizontal', // แนวนอน
+                slideMargin: 10,
+                auto: true,  // เลื่อนอัตโนมัติ
+                controls: true, // ปุ่มลูกศร
+                pager: true, // จุดสไล
+            });
+            $('.bxslider-2').bxSlider({
+                mode: 'vertical', //เเนวตัั้ง
+                slideWidth: 420,
+                minSlides: 3, //สไลที่ละ 3
+                moveSlides: 1, //เลื่อนทีละ 1
+                pager: false,
+                slideMargin: 5,
+            });
+        });
+    </script>
+    
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <div id="logo"><a href="index.html"><img src="img/logo.png" alt=""></a></div>
+            <div id="menu">
+                    <li><a href="index.html" class="active">หน้าหลัก</a></li>
+                    <li><a href="#">ข่าวสาร</a></li>
+                    <li><a href="#">คู่มือ</a></li>
+                    <li><a href="#">ชุมชน</a></li>
+                    <li><a href="#">บริการลูกค้า</a></li>
+            </div>
+            <!-- menu -->
+            <div id="user"><i class="fa-solid fa-user"></i></div>
+        </header>
+
+        <div id="banner">
+            <img src="img/picbanner.png" alt="">
+            <div id="download1">
+                <div id="pic-apple">
+                    <i class="fa-brands fa-apple"></i>
+                </div>
+                <p>App Store<br>
+                    ดาวน์โหลดเลย</p>
+            </div>
+            <!-- download1 -->
+            <div id="download2">
+                <div id="pic-app">
+                    <i class="fa-brands fa-google-play"></i>
+                </div>
+                <p>Play Store<br>
+                    ดาวน์โหลดเลย</p> 
+            </div>
+            <!-- download2 -->
+        </div>
+        <!-- banner -->
+
+        <div id="news">
+            <img src="img/News/bgNews.png" alt="">
+            <div id="topic-content1">ข่าวสารเกม</div>
+            <div id="content-news-left">
+                <ul class="bxslider">
+                    <li>
+                        <div id="news-left">
+                            <p>
+                                <img src="img/News/picnews1.png" alt="">
+                                <h2>เปิดตัวแพทช์ใหม่!</h2>
+                                <h3>อัปเดตฟีเจอร์ใหม่ใน Speed Drifter</h3>
+                            </p>
+                            <button>ดูเพิ่มเติม</button>
+                        </div>
+                    </li>
+                    <li>
+                        <div id="news-left">
+                            <p>
+                                <img src="img/News/picnews2.png" alt="">
+                                <h2>กิจกรรมใหม่!</h2>
+                                <h3>ร่วมสนุกในกิจกรรมภายในเกม</h3>
+                            </p>
+                            <button>ดูเพิ่มเติม</button>
+                        </div>
+                    </li>
+                    <li>
+                        <div id="news-left">
+                            <p>
+                                <img src="img/News/picnews3.png" alt="">
+                                <h2>Speedrifter X Hello Kitty!</h2>
+                                <h3>กิจกรรมพิเศษมากมายรอคุณอยู่</h3>
+                            </p>
+                            <button>ดูเพิ่มเติม</button>
+                        </div>
+                    <li>
+                        <div id="news-left">
+                            <p>
+                                <img src="img/News/picnews4.png" alt="">
+                                <h2>Asian Cup 2024!</h2>
+                                <h3>สมัครเเข่งขันได้เเล้ววันนี้</h3>
+                            </p>
+                            <button>ดูเพิ่มเติม</button>
+                        </div>
+                    </li>
+                </ul>
+                <!-- bxslider -->
+            </div>
+            <!-- content-news-left -->
+
+            <div id="content-news-right">
+                <div id="news-right">
+                    <div id="content-inside">
+                        <h1>การแข่งขันประจำปี Speed Drifter</h1><br>
+                            พบกับการแข่งขันประจำปี Speed Drifter  ที่มีผู้เข้าร่วมจากทั่วประเทศ<br> ใครจะคว้ารางวัลใหญ่ไปครอง?  ติดตามการถ่ายทอดสดได้ที่เว็บไซต์!<br><br><br>
+                        <h1>ร่วมสนุกกับกิจกรรมสุดพิเศษ</h1><br>
+                            เข้าร่วมกิจกรรมเทศกาลฤดูร้อนใน Speed Drifter<br> และลุ้นรับรถแข่งสุดพิเศษและไอเทมอื่น ๆ อีกมากมาย! อย่าพลาดโอกาสนี้!<br><br><br>
+                        <h1>สัมภาษณ์นักแข่งมือโปร</h1><br>
+                            มาพบกับนักแข่งมือโปรที่แบ่งปันเคล็ดลับและกลยุทธ์ในการเอาชนะคู่แข่ง<br> พร้อมความเห็นเกี่ยวกับอนาคตของเกม!
+                    </div>
+                    <!-- content-inside -->
+                    
+                    <div id="news-1"><img src="img/News/news-small-1.png" alt=""></div>
+                    <div id="news-2"><img src="img/News/news-small-2.png" alt=""></div>
+                    <div id="news-3"><img src="img/News/news-small-3.png" alt=""></div>
+                </div>
+                <!-- news-right -->
+            </div>
+            <!-- content-news-right -->
+        </div>
+        <!-- news -->
+
+        <div id="mode">
+            <img src="img/bgMode.png" alt="">
+            <div id="topic-content2">โหมดการเล่น</div>
+            <h1><img src="img/Mode/racing.png" alt=""></h1>
+            <h2><img src="img/Mode/battle.png" alt=""></h2>
+            <div id="mode-content">
+                <h3>Racing Mode<br><br><br>
+                    <p>
+                        ในโหมด Racing Mode ผู้เล่นจะได้แข่งขันกับผู้เล่นคนอื่นในสนามแข่งที่<br>
+                        หลากหลาย โดยมีเป้าหมายหลักคือการขับรถไปให้ถึงเส้นชัยเป็นคนแรก<br> ผู้เล่นสามารถเลือกแทร็คที่ชื่นชอบและปรับแต่งรถเพื่อ<br>
+                        เพิ่มความเร็วและประสิทธิภาพในเกม<br> รวมถึงการใช้ไอเทมเสริมเพื่อทำให้การแข่งขันน่าตื่นเต้นยิ่งขึ้น!<br><br><br>
+                    </p>
+                </h3>
+                <h4>Battle Mode<br><br><br>
+                    <p>
+                        Battle Mode คือโหมดที่ผู้เล่นต้องเผชิญหน้ากับคู่แข่งในสไตล์การต่อสู้<br> โดยนอกจากการแข่งรถแล้ว<br> ผู้เล่นยังต้องใช้ทักษะในการโจมตีและป้องกันเพื่อเอาชนะคู่แข่ง<br> โดยการเก็บไอเทมพิเศษบนแทร็คเพื่อใช้โจมตีหรือป้องกันตัวเอง<br> ทำให้เกมมีความตื่นเต้นและท้าทายมากยิ่งขึ้น<br><br><br>
+                    </p>
+                </h4>
+                <h5>Other Mode<br><br><br>
+                    <p>
+                        Other Mode ประกอบด้วยหลากหลายกิจกรรมและความท้าทายที่ไม่เหมือนใคร เช่น โหมด Time Trial<br> ที่ผู้เล่นต้องทำเวลาให้เร็วที่สุดในแทร็คเดียว หรือโหมด Team Racing ที่ผู้เล่นสามารถรวมทีมกับเพื่อนและแข่งกับทีมอื่น ๆ<br> เพื่อรับรางวัลและคะแนนสะสม<br> พร้อมกับกิจกรรมพิเศษที่จัดขึ้นในช่วงเทศกาลต่าง ๆ
+                    </p> 
+                </h5>
+            </div>
+            <!-- mode-content -->
+        </div>
+        <!-- mode -->
+       
+        <h6><img src="img/Mode/other.png" alt=""></h6> <!-- รูป other mode  -->
+
+        <div id="guide">
+            <img src="img/Guide/bgGuides.png" alt="">
+            <div id="topic-content3">คู่มือการเล่น</div>
+            <div id="slide1">
+                <p>สนามเเข่ง</p>
+                <ul class="bxslider-2">
+                    <img src="img/Guide/map/1.jpg" alt="">
+                    <img src="img/Guide/map/2.jpg" alt="">
+                    <img src="img/Guide/map/3.jpg" alt="">
+                    <img src="img/Guide/map/4.jpg" alt="">
+                    <img src="img/Guide/map/5.jpg" alt="">
+                    <img src="img/Guide/map/6.jpg" alt="">
+                </ul>
+            </div>
+            <!-- slide1 -->
+            <div id="slide2">
+                <p>รถเเข่ง</p>
+                <ul class="bxslider-2">
+                    <img src="img/Guide/car/1.jpg" alt="">
+                    <img src="img/Guide/car/2.jpg" alt="">
+                    <img src="img/Guide/car/3.jpg" alt="">
+                    <img src="img/Guide/car/4.jpg" alt="">
+                    <img src="img/Guide/car/5.jpg" alt="">
+                    <img src="img/Guide/car/6.jpg" alt="">
+                </ul>
+            </div>
+            <!-- slide2 -->
+            <div id="slide3">
+                <p>สัตว์เลี้ยง</p>
+                <ul class="bxslider-2">
+                    <img src="img/Guide/pet/1.jpg" alt="">
+                    <img src="img/Guide/pet/2.jpg" alt="">
+                    <img src="img/Guide/pet/3.jpg" alt="">
+                    <img src="img/Guide/pet/4.jpg" alt="">
+                    <img src="img/Guide/pet/5.jpg" alt="">
+                    <img src="img/Guide/pet/6.jpg" alt="">
+                </ul>
+            </div>
+            <!-- slide3 -->
+        </div>
+        <!-- guide -->
+
+        <div id="product">
+            <img src="img/Product/bgProduct.png" alt="">
+            <div id="topic-content4">สินค้า</div>
+            <ul class="bxslider">
+                <li>
+                    <div id="slide1">
+                        <img src="img/Product/product1.jpg" alt="">
+                        <p>โมเดลรถ Blue Shadow</p>
+                        <h1>2,500 บ.</h1>
+                        <button><i class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                    <div id="slide2">
+                        <img src="img/Product/product2.jpg" alt="">
+                        <p>ฟิกเกอร์ซีทรัส</p>
+                        <h2>3,500 บ.</h2>
+                        <button><i class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                    <div id="slide3">
+                        <img src="img/Product/product3.jpg" alt="">
+                        <p>โมเดลรถ White Stallion</p>
+                        <h3>2,500 บ.</h3>
+                        <button><i class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                </li>
+                <li>
+                    <div id="slide1">
+                        <img src="img/Product/product4.jpg" alt="">
+                        <p>โมเดลรถ S-Stargazer</p>
+                        <h1>2,500 บ.</h1>
+                        <button><i class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                    <div id="slide2">
+                        <img src="img/Product/product5.jpg" alt="">
+                        <p>มินิ ฟิกเกอร์ซีทรัส</p>
+                        <h2>350 บ.</h2>
+                        <button><i class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                    <div id="slide3">
+                        <img src="img/Product/product6.jpg" alt="">
+                        <p>โมเดลรถ StarLight</p>
+                        <h3>2,500 บ.</h3>
+                        <button><i class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                </li>   
+            </ul>
+            <!-- bxslider -->
+        </div>
+        <!-- product -->
+       
+
+        <div id="activity">
+            <img src="img/Activity/bgActivity.png" alt="">
+            <div id="topic-content5">กิจกรรม</div>
+            <div id="pic-act">
+                <h1><img src="img/Activity/1.jpg" alt=""></h1>
+                <h2><img src="img/Activity/2.jpg" alt=""></h2>
+                <h3><img src="img/Activity/3.jpg" alt=""></h3>
+            </div>
+            <!-- pic-act -->
+        </div>
+        <!-- activity -->
+
+        <div id="footer">
+            <img src="img/logo.png" alt="">
+            <h1><img src="img/Footter/Garena.jpg" alt=""></h1>
+            <h2><img src="img/Footter/Tencent.jpg" alt=""></h2>
+            <div id="line"></div>
+            <div id="follow">
+                <p>ติดตามเรา</p><br>
+                <a href="https://www.facebook.com/SpeedDriftersTH"><i class="fa-brands fa-square-facebook"></i></a>
+                <a href="https://www.youtube.com/@GarenaSpeedDriftersThailand"><i class="fa-brands fa-square-youtube"></i></a>
+                <a href="https://l.facebook.com/l.php?u=https%3A%2F%2Fdiscord.gg%2FmSyrWcAkUP%3Ffbclid%3DIwZXh0bgNhZW0CMTAAAR3bQQBu3rG4Jb0ffHxGKGrZxiauftDhM20DhSL-aeDZf_o1oMV3iQ-4erc_aem_XiJasrE2eE2jvzJi60xqlQ&h=AT0ypJsb1iiJTONx70UrCd0zofJ47Ojammd5W7MT7D3-6XPEtt-UeCPzcPYjbO72amaKzUsKA5Iohs_onBOMWi_f4qyQNC1jRKwaXHpTresd2kNawUyxio4POybxNHgx26DNts74S6lXxxpEHwQ6&__tn__=-UK-R&c[0]=AT2edGJqZ8sznQxA8rlFer98k_Kj9M1Om5wimDsQv6ZcpI9Sv4LSjzG7MZmwfc2pDFFpGTp-26bNMwursz7JkpTmW3QL7_LL-g7KXLWFhhNq7WcW-fvIbS6M33JtrjyFIzw7Hi1ozFMiLXabI3xTmtE3t9VcUco4f10WFBJO66R06tY5-5f7uqh8U01LDn_o9-qD4q1vnUqglJ8Tz-qQWuRDAMSaGBTy7kdz">
+                <i class="fa-brands fa-discord"></i></a>
+            </div>
+            <!-- follow -->
+            <div id="contact">
+                <p>ติดต่อเรา</p><br>
+                <a href="#"><i class="fa-solid fa-phone"></i>&nbsp; &nbsp; +123-456-7890</a><br>
+                <a href="#"><i class="fa-solid fa-envelope"></i>&nbsp; &nbsp; support@speeddrifter.com</a><br>
+                <a href="#"><i class="fa-solid fa-location-dot"></i>&nbsp; &nbsp; 123 ถนนสายเกม เมืองเกมส์แลนด์ ประเทศเกมส์</a>
+            </div>
+            <!-- contact -->
+            <div id="services">
+                <p>การบริการ</p><br><br>
+                <a href="#">การบริการ<br></a>
+                <a href="#">นโยบายความเป็นส่วนตัว<br></a>
+                <a href="#">ข้อกำหนดการให้บริการ<br></a>
+                <a href="#">การสนับสนุนลูกค้า</a>
+            </div>  
+            <!-- services -->
+        </div>
+        <!-- footer -->  
+    </div>
+    <!-- wrapper -->
+    
+</body>
+</html>
